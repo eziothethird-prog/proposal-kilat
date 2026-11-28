@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "proposal-kilat", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "4321"], "port": 4321 }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "proposal-kilat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ubah brief WhatsApp klien jadi proposal jasa website siap kirim.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve -l 4321 ."
+  }
+}

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proposal Kilat: brief WhatsApp jadi proposal website</title>
+  <meta name="description" content="Tempel brief klien dari WhatsApp, dapat proposal jasa website lengkap dengan harga, lingkup kerja, jadwal dan termin. Jalan di browser, tanpa server.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="./">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 2.5h8l4.5 4.5v14.5H6z"/><path d="M13.5 2.5V7.5H18.5"/><path d="M12.5 10.5l-3 4.5h3.5l-2 4"/></svg>
+      Proposal Kilat
+    </a>
+    <p class="tagline">Brief WhatsApp jadi proposal website, langsung di browser.</p>
+    <a class="bar-link" href="https://github.com/eziothethird-prog/proposal-kilat">Kode sumber</a>
+  </header>
+
+  <main class="workspace">
+    <section class="panel" aria-labelledby="brief-h">
+      <div class="step">
+        <h2 id="brief-h">Brief dari klien</h2>
+        <p class="hint">Tempel chat klien apa adanya. Tidak ada yang dikirim ke server.</p>
+        <textarea id="brief" rows="8" spellcheck="false" placeholder="Contoh: Halo kak, saya punya usaha katering di Semarang, mau bikin website buat nampilin menu..."></textarea>
+        <div class="row">
+          <button id="read" class="btn primary" type="button">Baca brief <kbd>Ctrl</kbd><kbd>Enter</kbd></button>
+          <button id="sample" class="btn" type="button">Coba contoh</button>
+        </div>
+      </div>
+
+      <form id="fields" class="step" autocomplete="off">
+        <h2>Data klien <span class="hint-inline">cek dan koreksi</span></h2>
+        <div class="grid2">
+          <label>Nama kontak<input name="contact"></label>
+          <label>Nama usaha<input name="business"></label>
+          <label>Jenis usaha<input name="businessType"></label>
+          <label>Kota<input name="city"></label>
+          <label>Budget maksimal (Rp)<input name="budget" inputmode="numeric" placeholder="kosongkan jika tidak disebut"></label>
+          <label>Tenggat<input name="deadline"></label>
+        </div>
+
+        <fieldset>
+          <legend>Paket</legend>
+          <div id="packages" class="choices"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tambahan</legend>
+          <div id="addons" class="choices"></div>
+        </fieldset>
+
+        <label class="check retainer"><input type="checkbox" name="retainer" checked> <span id="retainer-label"></span></label>
+      </form>
+
+      <details class="step sender">
+        <summary>Identitas Anda di proposal</summary>
+        <form id="sender" class="grid2" autocomplete="on">
+          <label>Nama atau studio<input name="name" autocomplete="name"></label>
+          <label>WhatsApp<input name="phone" autocomplete="tel" inputmode="tel"></label>
+          <label>Email<input name="email" autocomplete="email" type="email"></label>
+          <label>Situs<input name="site" autocomplete="url"></label>
+        </form>
+        <p class="hint">Disimpan di browser ini saja.</p>
+      </details>
+    </section>
+
+    <section class="output" aria-label="Pratinjau proposal">
+      <div class="toolbar">
+        <button id="copy-wa" class="btn primary" type="button" disabled>Salin ringkasan WA</button>
+        <button id="print" class="btn" type="button" disabled>Simpan PDF</button>
+        <span id="status" class="status" role="status"></span>
+      </div>
+      <article id="doc" class="paper" aria-live="polite">
+        <div class="empty">
+          <p class="empty-title">Proposal muncul di sini.</p>
+          <p>Tempel brief klien di kiri lalu tekan <strong>Baca brief</strong>, atau klik <strong>Coba contoh</strong>.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
