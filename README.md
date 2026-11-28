@@ -6,7 +6,7 @@ Tempel brief klien dari WhatsApp, dapat proposal jasa website yang siap dikirim:
 
 ![Proposal Kilat: brief klinik gigi di kiri, proposal jadi di kanan](docs/screenshot.png)
 
-Contoh hasil cetak: [docs/contoh-proposal.pdf](docs/contoh-proposal.pdf)
+**Coba langsung:** https://eziothethird-prog.github.io/proposal-kilat/ · Contoh hasil cetak: [docs/contoh-proposal.pdf](docs/contoh-proposal.pdf)
 
 ## Kenapa dibuat
 
