@@ -63,4 +63,4 @@ Memakai `node --test` bawaan Node 20+, tanpa dependency.
 
 ## Lisensi
 
-MIT. Lihat [LICENSE](LICENSE).
+MIT. Lihat [LICENSE](LICENSE). Font Fraunces dan Instrument Sans memakai SIL Open Font License 1.1.
